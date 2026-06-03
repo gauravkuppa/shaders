@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 001 — Breathing Gradient Field | 100 Days of Shaders</title>
+
+  <!-- Twitter / X Player Card — embeds the live shader as an interactive iframe in tweets -->
+  <!-- One-time setup: validate at https://cards-dev.twitter.com/validator to unlock player embeds -->
+  <meta name="twitter:card" content="player">
+  <meta name="twitter:site" content="@gauravkuppa">
+  <meta name="twitter:player" content="https://gauravkuppa.github.io/shaders/day-001/">
+  <meta name="twitter:player:width" content="600">
+  <meta name="twitter:player:height" content="720">
+  <meta property="og:title" content="Day 001 — Breathing Gradient Field">
+  <meta property="og:description" content="Interactive GLSL shader — tweak it live. #100DaysOfShaders">
+  <meta property="og:image" content="https://gauravkuppa.github.io/shaders/day-001/preview.png">
+  <meta property="og:url" content="https://gauravkuppa.github.io/shaders/day-001/">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #0a0a0a;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      font-family: system-ui, sans-serif;
+      color: #eee;
+    }
+    #glsl-canvas {
+      width: min(600px, 100vw);
+      height: min(600px, 100vw);
+      display: block;
+    }
+    #controls {
+      margin-top: 16px;
+      width: min(600px, 100vw);
+    }
+    /* Tweakpane overrides for dark bg */
+    .tp-dfwv { width: 100% !important; position: static !important; }
+  </style>
+</head>
+<body>
+
+  <!-- NO data-fragment-shader attribute — manual init in viewer.js avoids dual render loop -->
+  <canvas id="glsl-canvas"></canvas>
+  <div id="controls"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/glsl-canvas-js/dist/glsl-canvas.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tweakpane@4.0.3/dist/tweakpane.min.js"></script>
+  <script src="../../template/viewer.js"></script>
+
+</body>
+</html>
